@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVitrine | Loja de tecnologia</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="topo">
+        <nav class="container menu">
+            <a class="logo" href="index.html">TechVitrine</a>
+            <div class="links-menu">
+                <a href="index.html">Início</a>
+                <a href="selecionado.html?id=notebook-pro">Item selecionado</a>
+                <span class="carrinho">Carrinho <span id="cartCount">0</span></span>
+            </div>
+        </nav>
+
+        <section class="container banner">
+            <div class="banner-texto">
+                <span class="etiqueta">Catálogo responsivo</span>
+                <h1>Tecnologia para estudar, trabalhar e criar melhor.</h1>
+                <p>Escolha um produto da vitrine e veja os detalhes completos na segunda página.</p>
+                <a class="botao botao-principal" href="#produtos">Ver produtos</a>
+            </div>
+            <img src="img/banner.png" alt="Mesa com notebook, smartphone, fone e acessórios tecnológicos">
+        </section>
+    </header>
+
+    <main>
+        <section id="produtos" class="container">
+            <div class="cabecalho-secao">
+                <div>
+                    <span class="etiqueta">Vitrine</span>
+                    <h2>Produtos em destaque</h2>
+                </div>
+                <p>Layout feito com flexbox e media queries, usando a base dos cards fornecida.</p>
+            </div>
+
+            <section class="cards">
+                <div class="card">
+                    <img src="img/notebook.png" alt="Notebook Pro X1 aberto em superfície clara">
+                    <h3>Notebook Pro X1</h3>
+                    <p>Alta performance para estudos, edição e trabalho remoto.</p>
+                    <strong>R$ 4.899,00</strong>
+                    <a class="botao botao-secundario" href="selecionado.html?id=notebook-pro">Ver detalhes</a>
+                    <button class="botao botao-principal adicionar-carrinho" data-id="notebook-pro" data-nome="Notebook Pro X1">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="card">
+                    <img src="img/fone.png" alt="Fone wireless preto em superfície clara">
+                    <h3>Fone Wave Max</h3>
+                    <p>Som imersivo, cancelamento de ruído e bateria de longa duração.</p>
+                    <strong>R$ 649,00</strong>
+                    <a class="botao botao-secundario" href="selecionado.html?id=fone-wave">Selecionar</a>
+                    <button class="botao botao-principal adicionar-carrinho" data-id="fone-wave" data-nome="Fone Wave Max">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="card">
+                    <img src="img/smartphone.png" alt="Smartphone Neo 5G com tela em destaque">
+                    <h3>Smartphone Neo 5G</h3>
+                    <p>Tela fluida, câmera versátil e conexão rápida para o dia a dia.</p>
+                    <strong>R$ 2.399,00</strong>
+                    <a class="botao botao-secundario" href="selecionado.html?id=smartphone-neo">Tenho interesse</a>
+                    <button class="botao botao-principal adicionar-carrinho" data-id="smartphone-neo" data-nome="Smartphone Neo 5G">Adicionar ao carrinho</button>
+                </div>
+
+                <div class="card">
+                    <img src="img/relogio.png" alt="Relógio inteligente preto com tela acesa">
+                    <h3>Relógio Fit Pulse</h3>
+                    <p>Monitore treinos, notificações e saúde em um design compacto.</p>
+                    <strong>R$ 899,00</strong>
+                    <a class="botao botao-secundario" href="selecionado.html?id=relogio-fit">Ver detalhes</a>
+                    <button class="botao botao-principal adicionar-carrinho" data-id="relogio-fit" data-nome="Relógio Fit Pulse">Adicionar ao carrinho</button>
+                </div>
+            </section>
+        </section>
+
+        <section class="depoimentos">
+            <div class="container">
+                <div class="cabecalho-central">
+                    <span class="etiqueta">Depoimentos</span>
+                    <h2>Clientes satisfeitos</h2>
+                </div>
+
+                <section class="cards depoimentos-cards">
+                    <div class="depoimento">
+                        <p>"Comprei o notebook para a faculdade e ele chegou rápido, bem embalado e funcionando perfeitamente."</p>
+                        <strong>Mariana Alves</strong>
+                    </div>
+                    <div class="depoimento">
+                        <p>"O atendimento ajudou a escolher o produto certo. A página de detalhes deixou tudo claro."</p>
+                        <strong>Rafael Costa</strong>
+                    </div>
+                    <div class="depoimento">
+                        <p>"Gostei da vitrine no celular. Os cards ficam fáceis de ler e os botões funcionam bem."</p>
+                        <strong>Bianca Martins</strong>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p>&copy; 2026 TechVitrine. Todos os direitos reservados.</p>
+            <p>Projeto responsivo com HTML, CSS e media queries.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

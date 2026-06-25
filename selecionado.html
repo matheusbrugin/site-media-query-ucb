@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item selecionado | TechVitrine</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="topo topo-simples">
+        <nav class="container menu">
+            <a class="logo" href="index.html">TechVitrine</a>
+            <div class="links-menu">
+                <a href="index.html">Início</a>
+                <a href="selecionado.html?id=notebook-pro">Item selecionado</a>
+                <span class="carrinho">Carrinho <span id="cartCount">0</span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pagina-detalhes">
+        <section class="container detalhe-produto">
+            <img id="produtoImagem" src="img/notebook.png" alt="Imagem do produto selecionado">
+
+            <div class="detalhe-texto">
+                <a class="voltar" href="index.html#produtos">&larr; Voltar para a vitrine</a>
+                <span class="etiqueta">Item selecionado</span>
+                <h1 id="produtoNome">Notebook Pro X1</h1>
+                <p id="produtoDescricao">Alta performance para estudos, edição e trabalho remoto.</p>
+
+                <div class="valor-box">
+                    <span>Valor</span>
+                    <strong id="produtoValor">R$ 4.899,00</strong>
+                </div>
+
+                <ul id="produtoRecursos" class="recursos"></ul>
+
+                <div class="acoes-detalhe">
+                    <button id="addDetailCart" class="botao botao-principal adicionar-carrinho">Adicionar ao carrinho</button>
+                    <a class="botao botao-secundario" href="index.html#produtos">Escolher outro produto</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p>&copy; 2026 TechVitrine. Todos os direitos reservados.</p>
+            <p>Projeto responsivo com HTML, CSS e media queries.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
